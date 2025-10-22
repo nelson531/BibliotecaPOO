@@ -10,8 +10,13 @@ public class Main {
         System.out.println("2. Seleccionar una opcion");
         try {
             int opcion = sc.nextInt();
-        }catch (Exception e) {
-            throw new RuntimeException(e);
-        }
+            if (opcion == 1) {
+                System.out.println("Saliendo...");
+            }else{
+                System.out.println("opcion invalida");
+            }
+        }catch (java.util.InputMismatchException ex) {
+            System.out.println("Error: Ingrese un numero valido");
+        }sc.close();
     }
 }
